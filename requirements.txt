@@ -1,0 +1,8 @@
+# Python packages
+pandas
+sqlalchemy
+requests
+psycopg2-binary
+boto3
+awswrangler
+dbt-redshift
